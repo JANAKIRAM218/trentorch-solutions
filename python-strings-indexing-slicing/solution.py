@@ -24,17 +24,4 @@ def reverse_string(s: str) -> str:
 
 
 def every_kth_from(s: str, start: int, k: int) -> str:
-    n = len(s)
-    if start < -n or start >= n:
-        return ""
-
-    if start < 0:
-        start += n  
-
-    result = []
-    i = start
-    while i < n:
-        result.append(s[i])
-        i += k
-
-    return "".join(result)
+    return s[start::k]
