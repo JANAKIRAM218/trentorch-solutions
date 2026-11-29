@@ -15,7 +15,7 @@ def greet_formal(name: str, title: str) -> str:
     Example: greet_formal("Smith", "Dr.") -> "Good day, Dr. Smith."
     """
     
-    return f"Good day, {title} {name}."
+    return f'Good day, {title} {name}.'
 
 
 
